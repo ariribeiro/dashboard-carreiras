@@ -1,0 +1,479 @@
+{
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
+  "fonte": {
+    "nome": "Portal da Transparência — Servidores SIAPE",
+    "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
+  },
+  "filtro_cargo": "^ANALISTA (DE )?INFRA-?ESTRUT(URA)?$",
+  "total": 1031,
+  "por_situacao": [
+    {
+      "nome": "ATIVO PERMANENTE",
+      "qtd": 835
+    },
+    {
+      "nome": "ATIVO EM OUTRO ORGAO",
+      "qtd": 196
+    }
+  ],
+  "por_orgao_exercicio": [
+    {
+      "nome": "MINISTERIO DAS CIDADES",
+      "qtd": 167
+    },
+    {
+      "nome": "MIN DA INTEG E DO DESENV REGIONAL",
+      "qtd": 147
+    },
+    {
+      "nome": "Ministério de Minas e Energia",
+      "qtd": 120
+    },
+    {
+      "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
+      "qtd": 97
+    },
+    {
+      "nome": "MINISTERIO DE PORTOS E AEROPORTOS",
+      "qtd": 81
+    },
+    {
+      "nome": "MINISTERIO DOS TRANSPORTES",
+      "qtd": 79
+    },
+    {
+      "nome": "MINISTERIO DAS COMUNICACOES",
+      "qtd": 56
+    },
+    {
+      "nome": "Presidência da República",
+      "qtd": 43
+    },
+    {
+      "nome": "Departamento Nacional de Infraestrutura de Transportes",
+      "qtd": 39
+    },
+    {
+      "nome": "Agência Nacional de Transportes Terrestres",
+      "qtd": 24
+    },
+    {
+      "nome": "Departamento Nacional de Obras Contra as Secas",
+      "qtd": 12
+    },
+    {
+      "nome": "Ministério da Saúde",
+      "qtd": 10
+    },
+    {
+      "nome": "MIN DESENVOLV IND COMERCIO E SERVICOS",
+      "qtd": 9
+    },
+    {
+      "nome": "MINISTERIO DO PLANEJAMENTO E ORCAMENTO",
+      "qtd": 9
+    },
+    {
+      "nome": "MINISTERIO DO MEIO AMBIENTE",
+      "qtd": 9
+    },
+    {
+      "nome": "Ministério da Educação",
+      "qtd": 8
+    },
+    {
+      "nome": "MINISTERIO DA CULTURA",
+      "qtd": 7
+    },
+    {
+      "nome": "VALEC Engenharia, Construções e Ferrovias S.A.",
+      "qtd": 7
+    },
+    {
+      "nome": "Senado Federal",
+      "qtd": 7
+    },
+    {
+      "nome": "MINISTERIO DA FAZENDA",
+      "qtd": 6
+    },
+    {
+      "nome": "Controladoria-Geral da União",
+      "qtd": 6
+    },
+    {
+      "nome": "Ministério do Turismo",
+      "qtd": 6
+    },
+    {
+      "nome": "Agência Nacional de Águas",
+      "qtd": 6
+    },
+    {
+      "nome": "Fundo Nacional de Desenvolvimento da Educação",
+      "qtd": 6
+    },
+    {
+      "nome": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "qtd": 6
+    },
+    {
+      "nome": "MINISTERIO DO ESPORTE",
+      "qtd": 6
+    },
+    {
+      "nome": "Agência Nacional de Transportes Aquaviários",
+      "qtd": 5
+    },
+    {
+      "nome": "Agência Nacional de Aviação Civil",
+      "qtd": 5
+    },
+    {
+      "nome": "Fundação Nacional de Saúde",
+      "qtd": 5
+    },
+    {
+      "nome": "Instituto do Patrimônio Histórico e Artístico Nacional",
+      "qtd": 4
+    },
+    {
+      "nome": "Ministério da Ciência, Tecnologia, Inovações e Comunicações",
+      "qtd": 4
+    },
+    {
+      "nome": "Estados / Municípios / Empresas",
+      "qtd": 4
+    },
+    {
+      "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
+      "qtd": 3
+    },
+    {
+      "nome": "Agência Nacional de Energia Elétrica",
+      "qtd": 3
+    },
+    {
+      "nome": "Instituto Brasileiro do Meio Ambiente e Recursos Naturais Renováveis",
+      "qtd": 3
+    },
+    {
+      "nome": "Ministério da Justiça e Segurança Pública",
+      "qtd": 2
+    },
+    {
+      "nome": "Governo do Distrito Federal",
+      "qtd": 2
+    },
+    {
+      "nome": "Fundação Nacional do Índio",
+      "qtd": 2
+    },
+    {
+      "nome": "MINISTERIO DA DEFESA",
+      "qtd": 2
+    },
+    {
+      "nome": "MINISTERIO DA AGRICULTURA E PECUARIA",
+      "qtd": 1
+    },
+    {
+      "nome": "Ministério Público do Distrito Federal e Territórios",
+      "qtd": 1
+    },
+    {
+      "nome": "Câmara dos Deputados",
+      "qtd": 1
+    },
+    {
+      "nome": "Superintendência do Desenvolvimento do Centro-Oeste",
+      "qtd": 1
+    },
+    {
+      "nome": "Empresa de Processamento de Dados da Previdência Social",
+      "qtd": 1
+    },
+    {
+      "nome": "Governo do Estado de São Paulo",
+      "qtd": 1
+    },
+    {
+      "nome": "Empresa Brasileira de Serviços Hospitalares",
+      "qtd": 1
+    },
+    {
+      "nome": "Função Escola Nacional de Administração Pública",
+      "qtd": 1
+    },
+    {
+      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "qtd": 1
+    },
+    {
+      "nome": "Universidade Federal de São Carlos - SP",
+      "qtd": 1
+    },
+    {
+      "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
+      "qtd": 1
+    },
+    {
+      "nome": "Companhia Docas do Estado de São Paulo",
+      "qtd": 1
+    },
+    {
+      "nome": "Governo do Estado de Santa Catarina",
+      "qtd": 1
+    },
+    {
+      "nome": "MINISTERIO DAS MULHERES",
+      "qtd": 1
+    }
+  ],
+  "por_orgao_lotacao": [
+    {
+      "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
+      "qtd": 1031
+    }
+  ],
+  "por_uf": [
+    {
+      "nome": "DF",
+      "qtd": 828
+    },
+    {
+      "nome": "Não informado",
+      "qtd": 68
+    },
+    {
+      "nome": "RJ",
+      "qtd": 21
+    },
+    {
+      "nome": "PE",
+      "qtd": 15
+    },
+    {
+      "nome": "CE",
+      "qtd": 12
+    },
+    {
+      "nome": "PR",
+      "qtd": 10
+    },
+    {
+      "nome": "SC",
+      "qtd": 10
+    },
+    {
+      "nome": "RN",
+      "qtd": 9
+    },
+    {
+      "nome": "RS",
+      "qtd": 9
+    },
+    {
+      "nome": "MG",
+      "qtd": 9
+    },
+    {
+      "nome": "SP",
+      "qtd": 9
+    },
+    {
+      "nome": "BA",
+      "qtd": 8
+    },
+    {
+      "nome": "GO",
+      "qtd": 7
+    },
+    {
+      "nome": "PB",
+      "qtd": 6
+    },
+    {
+      "nome": "PI",
+      "qtd": 4
+    },
+    {
+      "nome": "PA",
+      "qtd": 2
+    },
+    {
+      "nome": "MS",
+      "qtd": 1
+    },
+    {
+      "nome": "AL",
+      "qtd": 1
+    },
+    {
+      "nome": "TO",
+      "qtd": 1
+    },
+    {
+      "nome": "SE",
+      "qtd": 1
+    }
+  ],
+  "por_classe_padrao": [
+    {
+      "classe": "A",
+      "padrao": "IV",
+      "qtd": 361
+    },
+    {
+      "classe": "A",
+      "padrao": "V",
+      "qtd": 1
+    },
+    {
+      "classe": "B",
+      "padrao": "III",
+      "qtd": 1
+    },
+    {
+      "classe": "B",
+      "padrao": "V",
+      "qtd": 17
+    },
+    {
+      "classe": "C",
+      "padrao": "I",
+      "qtd": 4
+    },
+    {
+      "classe": "C",
+      "padrao": "II",
+      "qtd": 5
+    },
+    {
+      "classe": "C",
+      "padrao": "III",
+      "qtd": 3
+    },
+    {
+      "classe": "C",
+      "padrao": "IV",
+      "qtd": 33
+    },
+    {
+      "classe": "C",
+      "padrao": "V",
+      "qtd": 68
+    },
+    {
+      "classe": "S",
+      "padrao": "I",
+      "qtd": 84
+    },
+    {
+      "classe": "S",
+      "padrao": "II",
+      "qtd": 15
+    },
+    {
+      "classe": "S",
+      "padrao": "III",
+      "qtd": 8
+    },
+    {
+      "classe": "S",
+      "padrao": "IV",
+      "qtd": 202
+    },
+    {
+      "classe": "S",
+      "padrao": "V",
+      "qtd": 229
+    }
+  ],
+  "funcao": {
+    "com_funcao": 525,
+    "por_sigla": [
+      {
+        "nome": "FEX",
+        "qtd": 464
+      },
+      {
+        "nome": "CCX",
+        "qtd": 53
+      },
+      {
+        "nome": "CTE",
+        "qtd": 4
+      },
+      {
+        "nome": "GF",
+        "qtd": 3
+      },
+      {
+        "nome": "FCE",
+        "qtd": 1
+      }
+    ]
+  },
+  "remuneracao_basica_bruta": {
+    "n": 1008,
+    "media": 25291.34,
+    "mediana": 25314.02,
+    "p10": 17729.98,
+    "p90": 34737.91,
+    "histograma": [
+      {
+        "min": 0,
+        "max": 17500,
+        "qtd": 1
+      },
+      {
+        "min": 17500,
+        "max": 20000,
+        "qtd": 282
+      },
+      {
+        "min": 20000,
+        "max": 22500,
+        "qtd": 92
+      },
+      {
+        "min": 22500,
+        "max": 25000,
+        "qtd": 61
+      },
+      {
+        "min": 25000,
+        "max": 27500,
+        "qtd": 216
+      },
+      {
+        "min": 27500,
+        "max": 30000,
+        "qtd": 135
+      },
+      {
+        "min": 30000,
+        "max": 32500,
+        "qtd": 86
+      },
+      {
+        "min": 32500,
+        "max": 35000,
+        "qtd": 86
+      },
+      {
+        "min": 35000,
+        "max": 40000,
+        "qtd": 41
+      },
+      {
+        "min": 40000,
+        "max": null,
+        "qtd": 8
+      }
+    ]
+  }
+}

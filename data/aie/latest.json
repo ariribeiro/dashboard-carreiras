@@ -1,17 +1,17 @@
 {
-  "referencia": "2026-09",
-  "gerado_em": "2026-11-09T00:00:01+00:00",
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
   "fonte": {
     "nome": "Portal da Transparência — Servidores SIAPE",
     "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
-    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202609_Servidores_SIAPE"
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
   },
   "filtro_cargo": "^ANALISTA (DE )?INFRA-?ESTRUT(URA)?$",
-  "total": 1032,
+  "total": 1031,
   "por_situacao": [
     {
       "nome": "ATIVO PERMANENTE",
-      "qtd": 836
+      "qtd": 835
     },
     {
       "nome": "ATIVO EM OUTRO ORGAO",
@@ -21,7 +21,7 @@
   "por_orgao_exercicio": [
     {
       "nome": "MINISTERIO DAS CIDADES",
-      "qtd": 166
+      "qtd": 167
     },
     {
       "nome": "MIN DA INTEG E DO DESENV REGIONAL",
@@ -29,19 +29,19 @@
     },
     {
       "nome": "Ministério de Minas e Energia",
-      "qtd": 123
+      "qtd": 120
     },
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
       "qtd": 97
     },
     {
-      "nome": "MINISTERIO DOS TRANSPORTES",
-      "qtd": 82
+      "nome": "MINISTERIO DE PORTOS E AEROPORTOS",
+      "qtd": 81
     },
     {
-      "nome": "MINISTERIO DE PORTOS E AEROPORTOS",
-      "qtd": 82
+      "nome": "MINISTERIO DOS TRANSPORTES",
+      "qtd": 79
     },
     {
       "nome": "MINISTERIO DAS COMUNICACOES",
@@ -49,15 +49,19 @@
     },
     {
       "nome": "Presidência da República",
-      "qtd": 45
+      "qtd": 43
     },
     {
       "nome": "Departamento Nacional de Infraestrutura de Transportes",
-      "qtd": 40
+      "qtd": 39
     },
     {
       "nome": "Agência Nacional de Transportes Terrestres",
-      "qtd": 23
+      "qtd": 24
+    },
+    {
+      "nome": "Departamento Nacional de Obras Contra as Secas",
+      "qtd": 12
     },
     {
       "nome": "Ministério da Saúde",
@@ -84,15 +88,15 @@
       "qtd": 7
     },
     {
+      "nome": "VALEC Engenharia, Construções e Ferrovias S.A.",
+      "qtd": 7
+    },
+    {
       "nome": "Senado Federal",
       "qtd": 7
     },
     {
-      "nome": "Agência Nacional de Águas",
-      "qtd": 7
-    },
-    {
-      "nome": "VALEC Engenharia, Construções e Ferrovias S.A.",
+      "nome": "MINISTERIO DA FAZENDA",
       "qtd": 6
     },
     {
@@ -104,7 +108,7 @@
       "qtd": 6
     },
     {
-      "nome": "Departamento Nacional de Obras Contra as Secas",
+      "nome": "Agência Nacional de Águas",
       "qtd": 6
     },
     {
@@ -120,11 +124,11 @@
       "qtd": 6
     },
     {
-      "nome": "MINISTERIO DA FAZENDA",
+      "nome": "Agência Nacional de Transportes Aquaviários",
       "qtd": 5
     },
     {
-      "nome": "Agência Nacional de Transportes Aquaviários",
+      "nome": "Agência Nacional de Aviação Civil",
       "qtd": 5
     },
     {
@@ -137,10 +141,6 @@
     },
     {
       "nome": "Ministério da Ciência, Tecnologia, Inovações e Comunicações",
-      "qtd": 4
-    },
-    {
-      "nome": "Agência Nacional de Aviação Civil",
       "qtd": 4
     },
     {
@@ -216,10 +216,6 @@
       "qtd": 1
     },
     {
-      "nome": "Instituto Chico Mendes de Conservação da Biodiversidade",
-      "qtd": 1
-    },
-    {
       "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
       "qtd": 1
     },
@@ -239,25 +235,25 @@
   "por_orgao_lotacao": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 1032
+      "qtd": 1031
     }
   ],
   "por_uf": [
     {
       "nome": "DF",
-      "qtd": 845
+      "qtd": 828
     },
     {
       "nome": "Não informado",
-      "qtd": 58
+      "qtd": 68
     },
     {
       "nome": "RJ",
-      "qtd": 20
+      "qtd": 21
     },
     {
       "nome": "PE",
-      "qtd": 14
+      "qtd": 15
     },
     {
       "nome": "CE",
@@ -265,10 +261,10 @@
     },
     {
       "nome": "PR",
-      "qtd": 11
+      "qtd": 10
     },
     {
-      "nome": "RS",
+      "nome": "SC",
       "qtd": 10
     },
     {
@@ -276,11 +272,15 @@
       "qtd": 9
     },
     {
-      "nome": "SP",
+      "nome": "RS",
       "qtd": 9
     },
     {
-      "nome": "SC",
+      "nome": "MG",
+      "qtd": 9
+    },
+    {
+      "nome": "SP",
       "qtd": 9
     },
     {
@@ -288,20 +288,16 @@
       "qtd": 8
     },
     {
-      "nome": "MG",
+      "nome": "GO",
       "qtd": 7
     },
     {
-      "nome": "GO",
+      "nome": "PB",
       "qtd": 6
     },
     {
-      "nome": "PB",
-      "qtd": 5
-    },
-    {
       "nome": "PI",
-      "qtd": 3
+      "qtd": 4
     },
     {
       "nome": "PA",
@@ -343,12 +339,12 @@
     {
       "classe": "B",
       "padrao": "V",
-      "qtd": 18
+      "qtd": 17
     },
     {
       "classe": "C",
       "padrao": "I",
-      "qtd": 3
+      "qtd": 4
     },
     {
       "classe": "C",
@@ -358,22 +354,22 @@
     {
       "classe": "C",
       "padrao": "III",
-      "qtd": 4
+      "qtd": 3
     },
     {
       "classe": "C",
       "padrao": "IV",
-      "qtd": 32
+      "qtd": 33
     },
     {
       "classe": "C",
       "padrao": "V",
-      "qtd": 71
+      "qtd": 68
     },
     {
       "classe": "S",
       "padrao": "I",
-      "qtd": 83
+      "qtd": 84
     },
     {
       "classe": "S",
@@ -383,36 +379,36 @@
     {
       "classe": "S",
       "padrao": "III",
-      "qtd": 10
+      "qtd": 8
     },
     {
       "classe": "S",
       "padrao": "IV",
-      "qtd": 200
+      "qtd": 202
     },
     {
       "classe": "S",
       "padrao": "V",
-      "qtd": 228
+      "qtd": 229
     }
   ],
   "funcao": {
-    "com_funcao": 518,
+    "com_funcao": 525,
     "por_sigla": [
       {
         "nome": "FEX",
-        "qtd": 457
+        "qtd": 464
       },
       {
         "nome": "CCX",
-        "qtd": 54
-      },
-      {
-        "nome": "GF",
-        "qtd": 3
+        "qtd": 53
       },
       {
         "nome": "CTE",
+        "qtd": 4
+      },
+      {
+        "nome": "GF",
         "qtd": 3
       },
       {
@@ -422,8 +418,8 @@
     ]
   },
   "remuneracao_basica_bruta": {
-    "n": 1009,
-    "media": 25253.14,
+    "n": 1008,
+    "media": 25291.34,
     "mediana": 25314.02,
     "p10": 17729.98,
     "p90": 34737.91,
@@ -436,17 +432,17 @@
       {
         "min": 17500,
         "max": 20000,
-        "qtd": 286
+        "qtd": 282
       },
       {
         "min": 20000,
         "max": 22500,
-        "qtd": 86
+        "qtd": 92
       },
       {
         "min": 22500,
         "max": 25000,
-        "qtd": 66
+        "qtd": 61
       },
       {
         "min": 25000,
@@ -456,7 +452,7 @@
       {
         "min": 27500,
         "max": 30000,
-        "qtd": 133
+        "qtd": 135
       },
       {
         "min": 30000,
@@ -466,12 +462,12 @@
       {
         "min": 32500,
         "max": 35000,
-        "qtd": 85
+        "qtd": 86
       },
       {
         "min": 35000,
         "max": 40000,
-        "qtd": 42
+        "qtd": 41
       },
       {
         "min": 40000,

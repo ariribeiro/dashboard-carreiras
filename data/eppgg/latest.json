@@ -1,13 +1,13 @@
 {
-  "referencia": "2026-09",
-  "gerado_em": "2026-11-08T18:35:45+00:00",
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
   "fonte": {
     "nome": "Portal da Transparência — Servidores SIAPE",
     "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
-    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202609_Servidores_SIAPE"
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
   },
   "filtro_cargo": "^ESP(ECIALISTA)? (EM )?POL(ITICAS)? PUBL(ICAS)? (E )?GEST(AO)? GOVERN(AMENTAL)?$",
-  "total": 1064,
+  "total": 1060,
   "por_situacao": [
     {
       "nome": "ATIVO PERMANENTE",
@@ -15,13 +15,13 @@
     },
     {
       "nome": "ATIVO EM OUTRO ORGAO",
-      "qtd": 287
+      "qtd": 283
     }
   ],
   "por_orgao_exercicio": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 241
+      "qtd": 238
     },
     {
       "nome": "Conselho Administrativo de Defesa Econômica",
@@ -29,15 +29,15 @@
     },
     {
       "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
-      "qtd": 57
+      "qtd": 60
     },
     {
       "nome": "MIN DESENVOLV IND COMERCIO E SERVICOS",
-      "qtd": 55
+      "qtd": 54
     },
     {
       "nome": "Presidência da República",
-      "qtd": 51
+      "qtd": 49
     },
     {
       "nome": "MINISTERIO DA FAZENDA",
@@ -45,11 +45,11 @@
     },
     {
       "nome": "Ministério da Educação",
-      "qtd": 36
+      "qtd": 35
     },
     {
       "nome": "Instituto de Pesquisa Econômica Aplicada",
-      "qtd": 32
+      "qtd": 33
     },
     {
       "nome": "Função Escola Nacional de Administração Pública",
@@ -57,7 +57,7 @@
     },
     {
       "nome": "Ministério de Minas e Energia",
-      "qtd": 25
+      "qtd": 26
     },
     {
       "nome": "MINISTERIO DO MEIO AMBIENTE",
@@ -65,15 +65,11 @@
     },
     {
       "nome": "MINISTERIO DAS CIDADES",
-      "qtd": 21
+      "qtd": 22
     },
     {
       "nome": "MIN DO DESENV AGR E AGRIC FAMILIAR",
       "qtd": 19
-    },
-    {
-      "nome": "Ministério da Justiça e Segurança Pública",
-      "qtd": 18
     },
     {
       "nome": "Ministério da Saúde",
@@ -81,7 +77,11 @@
     },
     {
       "nome": "MIN DA INTEG E DO DESENV REGIONAL",
-      "qtd": 16
+      "qtd": 17
+    },
+    {
+      "nome": "Ministério da Justiça e Segurança Pública",
+      "qtd": 17
     },
     {
       "nome": "MINISTERIO DA AGRICULTURA E PECUARIA",
@@ -89,7 +89,7 @@
     },
     {
       "nome": "MINISTERIO DO PLANEJAMENTO E ORCAMENTO",
-      "qtd": 15
+      "qtd": 14
     },
     {
       "nome": "MINISTERIO DA PREVIDENCIA SOCIAL",
@@ -108,10 +108,6 @@
       "qtd": 12
     },
     {
-      "nome": "MINISTERIO DA CULTURA",
-      "qtd": 11
-    },
-    {
       "nome": "MINISTERIO DAS COMUNICACOES",
       "qtd": 10
     },
@@ -120,12 +116,12 @@
       "qtd": 10
     },
     {
-      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "nome": "MINISTERIO DA CULTURA",
       "qtd": 10
     },
     {
-      "nome": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
-      "qtd": 9
+      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "qtd": 10
     },
     {
       "nome": "MINISTERIO DO TRABALHO E EMPREGO",
@@ -140,7 +136,15 @@
       "qtd": 9
     },
     {
+      "nome": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "qtd": 8
+    },
+    {
       "nome": "Instituto Brasileiro de Museus",
+      "qtd": 8
+    },
+    {
+      "nome": "AGENCIA NACIONAL DE PROTECAO DE DADOS",
       "qtd": 8
     },
     {
@@ -148,15 +152,11 @@
       "qtd": 8
     },
     {
-      "nome": "Agência Nacional de Aviação Civil",
-      "qtd": 7
-    },
-    {
-      "nome": "AGENCIA NACIONAL DE PROTECAO DE DADOS",
-      "qtd": 7
-    },
-    {
       "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
+      "qtd": 8
+    },
+    {
+      "nome": "Agência Nacional de Aviação Civil",
       "qtd": 7
     },
     {
@@ -185,11 +185,11 @@
     },
     {
       "nome": "MINISTERIO DO ESPORTE",
-      "qtd": 5
+      "qtd": 6
     },
     {
       "nome": "Controladoria-Geral da União",
-      "qtd": 4
+      "qtd": 5
     },
     {
       "nome": "MINISTERIO DA PESCA E AQUICULTURA",
@@ -200,16 +200,16 @@
       "qtd": 4
     },
     {
-      "nome": "MINISTERIO DOS POVOS INDIGENAS",
-      "qtd": 4
-    },
-    {
       "nome": "Ministério do Turismo",
       "qtd": 4
     },
     {
       "nome": "MINISTERIO DAS MULHERES",
       "qtd": 4
+    },
+    {
+      "nome": "MINISTERIO DOS POVOS INDIGENAS",
+      "qtd": 3
     },
     {
       "nome": "Governo do Distrito Federal",
@@ -225,6 +225,10 @@
     },
     {
       "nome": "Vice Presidência da República",
+      "qtd": 2
+    },
+    {
+      "nome": "Procuradoria-Geral da República",
       "qtd": 2
     },
     {
@@ -276,14 +280,6 @@
       "qtd": 2
     },
     {
-      "nome": "Conselho da Justiça Federal",
-      "qtd": 2
-    },
-    {
-      "nome": "FUNDACAO CASA DE RUI BARBOSA",
-      "qtd": 1
-    },
-    {
       "nome": "Comissão Nacional de Energia Nuclear",
       "qtd": 1
     },
@@ -309,10 +305,6 @@
     },
     {
       "nome": "Governo do Estado de São Paulo",
-      "qtd": 1
-    },
-    {
-      "nome": "Tribunal Superior Eleitoral",
       "qtd": 1
     },
     {
@@ -352,10 +344,6 @@
       "qtd": 1
     },
     {
-      "nome": "Prefeitura Municipal de Recife - PE",
-      "qtd": 1
-    },
-    {
       "nome": "Fundação de Previdência Complementar do Servidor Público Federal",
       "qtd": 1
     },
@@ -384,28 +372,28 @@
       "qtd": 1
     },
     {
-      "nome": "Procuradoria-Geral da República",
+      "nome": "Conselho da Justiça Federal",
       "qtd": 1
     }
   ],
   "por_orgao_lotacao": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 1064
+      "qtd": 1060
     }
   ],
   "por_uf": [
     {
       "nome": "DF",
-      "qtd": 950
+      "qtd": 951
     },
     {
       "nome": "Não informado",
-      "qtd": 54
+      "qtd": 51
     },
     {
       "nome": "RJ",
-      "qtd": 29
+      "qtd": 28
     },
     {
       "nome": "MG",
@@ -417,7 +405,7 @@
     },
     {
       "nome": "RS",
-      "qtd": 5
+      "qtd": 4
     },
     {
       "nome": "SC",
@@ -476,7 +464,7 @@
     {
       "classe": "C",
       "padrao": "IV",
-      "qtd": 3
+      "qtd": 2
     },
     {
       "classe": "C",
@@ -506,23 +494,23 @@
     {
       "classe": "S",
       "padrao": "V",
-      "qtd": 822
+      "qtd": 819
     }
   ],
   "funcao": {
-    "com_funcao": 529,
+    "com_funcao": 535,
     "por_sigla": [
       {
         "nome": "FEX",
-        "qtd": 444
+        "qtd": 449
       },
       {
         "nome": "CCX",
-        "qtd": 76
+        "qtd": 78
       },
       {
         "nome": "CCT",
-        "qtd": 5
+        "qtd": 4
       },
       {
         "nome": "CA",
@@ -539,16 +527,16 @@
     ]
   },
   "remuneracao_basica_bruta": {
-    "n": 988,
-    "media": 38508.59,
+    "n": 983,
+    "media": 38536.91,
     "mediana": 36694.0,
-    "p10": 26437.35,
-    "p90": 48599.57,
+    "p10": 27101.41,
+    "p90": 48890.47,
     "histograma": [
       {
         "min": 0,
         "max": 20000,
-        "qtd": 1
+        "qtd": 3
       },
       {
         "min": 20000,
@@ -558,42 +546,42 @@
       {
         "min": 25000,
         "max": 27500,
-        "qtd": 102
+        "qtd": 97
       },
       {
         "min": 27500,
         "max": 30000,
-        "qtd": 48
+        "qtd": 51
       },
       {
         "min": 30000,
         "max": 32500,
-        "qtd": 7
+        "qtd": 4
       },
       {
         "min": 32500,
         "max": 35000,
-        "qtd": 36
+        "qtd": 39
       },
       {
         "min": 35000,
         "max": 37500,
-        "qtd": 352
+        "qtd": 345
       },
       {
         "min": 37500,
         "max": 40000,
-        "qtd": 63
+        "qtd": 58
       },
       {
         "min": 40000,
         "max": 45000,
-        "qtd": 123
+        "qtd": 129
       },
       {
         "min": 45000,
         "max": null,
-        "qtd": 256
+        "qtd": 257
       }
     ]
   }

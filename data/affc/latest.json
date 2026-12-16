@@ -1,31 +1,31 @@
 {
-  "referencia": "2026-09",
-  "gerado_em": "2026-11-11T19:26:12+00:00",
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
   "fonte": {
     "nome": "Portal da Transparência — Servidores SIAPE",
     "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
-    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202609_Servidores_SIAPE"
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
   },
   "filtro_cargo": "^AUDITOR FEDERAL (DE )?FINANC(AS)? (E )?CONTROLE$",
-  "total": 2558,
+  "total": 2561,
   "por_situacao": [
     {
       "nome": "ATIVO PERMANENTE",
-      "qtd": 2235
+      "qtd": 2240
     },
     {
       "nome": "ATIVO EM OUTRO ORGAO",
-      "qtd": 323
+      "qtd": 321
     }
   ],
   "por_orgao_exercicio": [
     {
       "nome": "Controladoria-Geral da União",
-      "qtd": 1527
+      "qtd": 1522
     },
     {
       "nome": "MINISTERIO DA FAZENDA",
-      "qtd": 693
+      "qtd": 703
     },
     {
       "nome": "Presidência da República",
@@ -33,7 +33,7 @@
     },
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 25
+      "qtd": 24
     },
     {
       "nome": "Governo do Estado de São Paulo",
@@ -41,14 +41,10 @@
     },
     {
       "nome": "MINISTERIO DO PLANEJAMENTO E ORCAMENTO",
-      "qtd": 13
+      "qtd": 14
     },
     {
       "nome": "MIN DESENVOLV IND COMERCIO E SERVICOS",
-      "qtd": 9
-    },
-    {
-      "nome": "ADVOCACIA-GERAL DA UNIAO",
       "qtd": 9
     },
     {
@@ -60,8 +56,8 @@
       "qtd": 9
     },
     {
-      "nome": "Poder Executivo Federal",
-      "qtd": 7
+      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "qtd": 8
     },
     {
       "nome": "Câmara dos Deputados",
@@ -81,6 +77,10 @@
     },
     {
       "nome": "Ministério da Educação",
+      "qtd": 6
+    },
+    {
+      "nome": "Poder Executivo Federal",
       "qtd": 6
     },
     {
@@ -140,6 +140,10 @@
       "qtd": 4
     },
     {
+      "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
+      "qtd": 4
+    },
+    {
       "nome": "Senado Federal",
       "qtd": 4
     },
@@ -169,14 +173,6 @@
     },
     {
       "nome": "MINISTERIO DO ESPORTE",
-      "qtd": 3
-    },
-    {
-      "nome": "MINISTERIO DA PREVIDENCIA SOCIAL",
-      "qtd": 3
-    },
-    {
-      "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
       "qtd": 3
     },
     {
@@ -213,6 +209,10 @@
     },
     {
       "nome": "Ministério da Saúde",
+      "qtd": 2
+    },
+    {
+      "nome": "MINISTERIO DA PREVIDENCIA SOCIAL",
       "qtd": 2
     },
     {
@@ -308,6 +308,10 @@
       "qtd": 1
     },
     {
+      "nome": "Universidade Federal Rural de Pernambuco",
+      "qtd": 1
+    },
+    {
       "nome": "Nuclebrás Equipamentos Pesados",
       "qtd": 1
     },
@@ -317,10 +321,6 @@
     },
     {
       "nome": "Governo do Estado do Piauí",
-      "qtd": 1
-    },
-    {
-      "nome": "Ministério Público Militar",
       "qtd": 1
     },
     {
@@ -348,15 +348,15 @@
       "qtd": 1
     },
     {
+      "nome": "Agência Nacional de Vigilância Sanitária",
+      "qtd": 1
+    },
+    {
       "nome": "Supremo Tribunal Federal",
       "qtd": 1
     },
     {
       "nome": "Superintendência de Seguros Privados",
-      "qtd": 1
-    },
-    {
-      "nome": "Instituto de Pesquisa Econômica Aplicada",
       "qtd": 1
     },
     {
@@ -419,45 +419,45 @@
   "por_orgao_lotacao": [
     {
       "nome": "Controladoria-Geral da União",
-      "qtd": 1729
+      "qtd": 1724
     },
     {
       "nome": "MINISTERIO DA FAZENDA",
-      "qtd": 822
+      "qtd": 831
     },
     {
       "nome": "Poder Executivo Federal",
-      "qtd": 7
+      "qtd": 6
     }
   ],
   "por_uf": [
     {
       "nome": "DF",
-      "qtd": 1806
+      "qtd": 1814
     },
     {
       "nome": "Não informado",
-      "qtd": 95
+      "qtd": 93
     },
     {
       "nome": "RJ",
-      "qtd": 69
+      "qtd": 68
     },
     {
       "nome": "MG",
-      "qtd": 47
+      "qtd": 48
     },
     {
       "nome": "SP",
       "qtd": 44
     },
     {
-      "nome": "CE",
-      "qtd": 39
+      "nome": "PE",
+      "qtd": 40
     },
     {
-      "nome": "PE",
-      "qtd": 39
+      "nome": "CE",
+      "qtd": 38
     },
     {
       "nome": "BA",
@@ -465,11 +465,11 @@
     },
     {
       "nome": "ES",
-      "qtd": 30
+      "qtd": 29
     },
     {
       "nome": "SC",
-      "qtd": 30
+      "qtd": 29
     },
     {
       "nome": "RS",
@@ -504,11 +504,11 @@
       "qtd": 19
     },
     {
-      "nome": "PI",
-      "qtd": 19
+      "nome": "RN",
+      "qtd": 18
     },
     {
-      "nome": "RN",
+      "nome": "PI",
       "qtd": 18
     },
     {
@@ -548,7 +548,7 @@
     {
       "classe": "B",
       "padrao": "IV",
-      "qtd": 29
+      "qtd": 40
     },
     {
       "classe": "B",
@@ -563,12 +563,12 @@
     {
       "classe": "C",
       "padrao": "II",
-      "qtd": 36
+      "qtd": 33
     },
     {
       "classe": "C",
       "padrao": "III",
-      "qtd": 172
+      "qtd": 173
     },
     {
       "classe": "C",
@@ -593,51 +593,51 @@
     {
       "classe": "S",
       "padrao": "III",
-      "qtd": 122
+      "qtd": 121
     },
     {
       "classe": "S",
       "padrao": "IV",
-      "qtd": 145
+      "qtd": 143
     },
     {
       "classe": "S",
       "padrao": "V",
-      "qtd": 1775
+      "qtd": 1772
     }
   ],
   "funcao": {
-    "com_funcao": 948,
+    "com_funcao": 942,
     "por_sigla": [
       {
         "nome": "FEX",
-        "qtd": 887
+        "qtd": 881
       },
       {
         "nome": "CCX",
-        "qtd": 43
+        "qtd": 42
       },
       {
         "nome": "GF",
         "qtd": 12
       },
       {
-        "nome": "CCT",
+        "nome": "CGE",
         "qtd": 3
       },
       {
-        "nome": "CGE",
+        "nome": "CCT",
         "qtd": 2
       },
       {
         "nome": "CD",
-        "qtd": 1
+        "qtd": 2
       }
     ]
   },
   "remuneracao_basica_bruta": {
-    "n": 2497,
-    "media": 37240.3,
+    "n": 2499,
+    "media": 37193.38,
     "mediana": 36694.0,
     "p10": 29352.48,
     "p90": 45345.81,
@@ -650,47 +650,47 @@
       {
         "min": 25000,
         "max": 30000,
-        "qtd": 256
+        "qtd": 265
       },
       {
         "min": 30000,
         "max": 32500,
-        "qtd": 68
+        "qtd": 69
       },
       {
         "min": 32500,
         "max": 35000,
-        "qtd": 161
+        "qtd": 163
       },
       {
         "min": 35000,
         "max": 37500,
-        "qtd": 1234
+        "qtd": 1225
       },
       {
         "min": 37500,
         "max": 40000,
-        "qtd": 344
+        "qtd": 338
       },
       {
         "min": 40000,
         "max": 42500,
-        "qtd": 102
+        "qtd": 107
       },
       {
         "min": 42500,
         "max": 45000,
-        "qtd": 42
+        "qtd": 43
       },
       {
         "min": 45000,
         "max": 50000,
-        "qtd": 271
+        "qtd": 269
       },
       {
         "min": 50000,
         "max": null,
-        "qtd": 17
+        "qtd": 18
       }
     ]
   }

@@ -1,27 +1,27 @@
 {
-  "referencia": "2026-09",
-  "gerado_em": "2026-11-06T14:40:39+00:00",
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
   "fonte": {
     "nome": "Portal da Transparência — Servidores SIAPE",
     "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
-    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202609_Servidores_SIAPE"
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
   },
   "filtro_cargo": "^ANALISTA EM TECNOL(OGIA)? DA INFORMACAO$",
-  "total": 762,
+  "total": 758,
   "por_situacao": [
     {
       "nome": "ATIVO PERMANENTE",
-      "qtd": 719
+      "qtd": 712
     },
     {
       "nome": "ATIVO EM OUTRO ORGAO",
-      "qtd": 43
+      "qtd": 46
     }
   ],
   "por_orgao_exercicio": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 248
+      "qtd": 247
     },
     {
       "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
@@ -32,23 +32,23 @@
       "qtd": 25
     },
     {
-      "nome": "Ministério da Justiça e Segurança Pública",
-      "qtd": 21
-    },
-    {
       "nome": "Presidência da República",
-      "qtd": 21
+      "qtd": 23
     },
     {
       "nome": "MINISTERIO DA AGRICULTURA E PECUARIA",
+      "qtd": 21
+    },
+    {
+      "nome": "Ministério da Justiça e Segurança Pública",
       "qtd": 20
     },
     {
-      "nome": "MIN DA INTEG E DO DESENV REGIONAL",
-      "qtd": 16
+      "nome": "Ministério da Saúde",
+      "qtd": 17
     },
     {
-      "nome": "Ministério da Saúde",
+      "nome": "MIN DA INTEG E DO DESENV REGIONAL",
       "qtd": 16
     },
     {
@@ -61,7 +61,11 @@
     },
     {
       "nome": "MINISTERIO DOS TRANSPORTES",
-      "qtd": 15
+      "qtd": 14
+    },
+    {
+      "nome": "INST NAC DE TECN DA INFORMACAO",
+      "qtd": 14
     },
     {
       "nome": "MINISTERIO DA FAZENDA",
@@ -69,26 +73,18 @@
     },
     {
       "nome": "Ministério da Educação",
-      "qtd": 13
+      "qtd": 12
     },
     {
-      "nome": "INST NAC DE TECN DA INFORMACAO",
-      "qtd": 13
+      "nome": "Fundação Nacional do Índio",
+      "qtd": 12
     },
     {
       "nome": "Ministério de Minas e Energia",
       "qtd": 11
     },
     {
-      "nome": "Fundação Nacional do Índio",
-      "qtd": 11
-    },
-    {
       "nome": "Fundo Nacional de Desenvolvimento da Educação",
-      "qtd": 10
-    },
-    {
-      "nome": "ADVOCACIA-GERAL DA UNIAO",
       "qtd": 10
     },
     {
@@ -104,6 +100,10 @@
       "qtd": 9
     },
     {
+      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "qtd": 9
+    },
+    {
       "nome": "MINISTERIO DA CULTURA",
       "qtd": 9
     },
@@ -112,7 +112,7 @@
       "qtd": 8
     },
     {
-      "nome": "MIN DOS DIR HUM E DA CIDADANIA",
+      "nome": "MINISTERIO DAS CIDADES",
       "qtd": 8
     },
     {
@@ -124,23 +124,23 @@
       "qtd": 8
     },
     {
+      "nome": "MIN DOS DIR HUM E DA CIDADANIA",
+      "qtd": 7
+    },
+    {
+      "nome": "MINISTERIO DA PESCA E AQUICULTURA",
+      "qtd": 7
+    },
+    {
       "nome": "Instituto Nacional de Estudos e Pesquisas Educacionais",
-      "qtd": 7
-    },
-    {
-      "nome": "Instituto Chico Mendes de Conservação da Biodiversidade",
-      "qtd": 7
-    },
-    {
-      "nome": "MINISTERIO DAS CIDADES",
-      "qtd": 7
+      "qtd": 6
     },
     {
       "nome": "Conselho Administrativo de Defesa Econômica",
       "qtd": 6
     },
     {
-      "nome": "MINISTERIO DA PESCA E AQUICULTURA",
+      "nome": "Instituto Chico Mendes de Conservação da Biodiversidade",
       "qtd": 6
     },
     {
@@ -160,10 +160,6 @@
       "qtd": 5
     },
     {
-      "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
-      "qtd": 5
-    },
-    {
       "nome": "Instituto Nacional de Colonização e Reforma Agrária",
       "qtd": 5
     },
@@ -173,6 +169,10 @@
     },
     {
       "nome": "Estados / Municípios / Empresas",
+      "qtd": 5
+    },
+    {
+      "nome": "Agência Nacional de Transportes Terrestres",
       "qtd": 5
     },
     {
@@ -204,10 +204,6 @@
       "qtd": 4
     },
     {
-      "nome": "Agência Nacional de Transportes Terrestres",
-      "qtd": 4
-    },
-    {
       "nome": "Instituto de Pesquisa Econômica Aplicada",
       "qtd": 3
     },
@@ -224,7 +220,7 @@
       "qtd": 3
     },
     {
-      "nome": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+      "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
       "qtd": 3
     },
     {
@@ -236,19 +232,11 @@
       "qtd": 3
     },
     {
-      "nome": "Instituto Nacional do Seguro Social",
-      "qtd": 3
-    },
-    {
       "nome": "Agência Nacional de Energia Elétrica",
       "qtd": 3
     },
     {
       "nome": "MINISTERIO DO ESPORTE",
-      "qtd": 3
-    },
-    {
-      "nome": "MINISTERIO DOS POVOS INDIGENAS",
       "qtd": 3
     },
     {
@@ -260,7 +248,15 @@
       "qtd": 2
     },
     {
+      "nome": "Poder Executivo Federal",
+      "qtd": 2
+    },
+    {
       "nome": "Agência Nacional do Cinema",
+      "qtd": 2
+    },
+    {
+      "nome": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
       "qtd": 2
     },
     {
@@ -268,7 +264,11 @@
       "qtd": 2
     },
     {
-      "nome": "Agência Nacional de Vigilância Sanitária",
+      "nome": "Instituto Nacional do Seguro Social",
+      "qtd": 2
+    },
+    {
+      "nome": "Empresa Brasileira de Serviços Hospitalares",
       "qtd": 2
     },
     {
@@ -280,6 +280,14 @@
       "qtd": 2
     },
     {
+      "nome": "MINISTERIO DOS POVOS INDIGENAS",
+      "qtd": 2
+    },
+    {
+      "nome": "Agência Nacional de Vigilância Sanitária",
+      "qtd": 2
+    },
+    {
       "nome": "Departamento Nacional de Infraestrutura de Transportes",
       "qtd": 2
     },
@@ -288,15 +296,7 @@
       "qtd": 2
     },
     {
-      "nome": "Poder Executivo Federal",
-      "qtd": 1
-    },
-    {
       "nome": "Agência Nacional de Saúde Suplementar",
-      "qtd": 1
-    },
-    {
-      "nome": "Superintendência de Seguros Privados",
       "qtd": 1
     },
     {
@@ -305,10 +305,6 @@
     },
     {
       "nome": "Governo do Estado de São Paulo",
-      "qtd": 1
-    },
-    {
-      "nome": "Empresa Brasileira de Serviços Hospitalares",
       "qtd": 1
     },
     {
@@ -322,30 +318,26 @@
     {
       "nome": "Agência Nacional de Mineração",
       "qtd": 1
-    },
-    {
-      "nome": "Fundação Alexandre Gusmão",
-      "qtd": 1
     }
   ],
   "por_orgao_lotacao": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 761
+      "qtd": 756
     },
     {
       "nome": "Poder Executivo Federal",
-      "qtd": 1
+      "qtd": 2
     }
   ],
   "por_uf": [
     {
       "nome": "DF",
-      "qtd": 720
+      "qtd": 716
     },
     {
       "nome": "Não informado",
-      "qtd": 24
+      "qtd": 23
     },
     {
       "nome": "RJ",
@@ -357,6 +349,10 @@
     },
     {
       "nome": "MG",
+      "qtd": 1
+    },
+    {
+      "nome": "BA",
       "qtd": 1
     },
     {
@@ -372,12 +368,12 @@
     {
       "classe": "A",
       "padrao": "I",
-      "qtd": 271
+      "qtd": 265
     },
     {
       "classe": "A",
       "padrao": "II",
-      "qtd": 100
+      "qtd": 102
     },
     {
       "classe": "A",
@@ -407,12 +403,12 @@
     {
       "classe": "B",
       "padrao": "V",
-      "qtd": 54
+      "qtd": 53
     },
     {
       "classe": "B",
       "padrao": "VI",
-      "qtd": 61
+      "qtd": 62
     },
     {
       "classe": "C",
@@ -427,7 +423,7 @@
     {
       "classe": "C",
       "padrao": "III",
-      "qtd": 30
+      "qtd": 29
     },
     {
       "classe": "C",
@@ -437,7 +433,7 @@
     {
       "classe": "C",
       "padrao": "V",
-      "qtd": 81
+      "qtd": 82
     },
     {
       "classe": "C",
@@ -446,66 +442,62 @@
     }
   ],
   "funcao": {
-    "com_funcao": 422,
+    "com_funcao": 439,
     "por_sigla": [
       {
         "nome": "FEX",
-        "qtd": 399
+        "qtd": 417
       },
       {
         "nome": "CCX",
-        "qtd": 16
+        "qtd": 18
       },
       {
-        "nome": "CCT",
-        "qtd": 4
+        "nome": "GF",
+        "qtd": 2
       },
       {
         "nome": "CGE",
         "qtd": 2
-      },
-      {
-        "nome": "GF",
-        "qtd": 1
       }
     ]
   },
   "remuneracao_basica_bruta": {
-    "n": 750,
-    "media": 17493.78,
-    "mediana": 16061.59,
+    "n": 744,
+    "media": 17645.32,
+    "mediana": 16109.25,
     "p10": 11150.8,
-    "p90": 25864.18,
+    "p90": 25424.37,
     "histograma": [
       {
         "min": 0,
         "max": 10000,
-        "qtd": 4
+        "qtd": 1
       },
       {
         "min": 10000,
         "max": 12500,
-        "qtd": 244
+        "qtd": 224
       },
       {
         "min": 12500,
         "max": 15000,
-        "qtd": 53
+        "qtd": 60
       },
       {
         "min": 15000,
         "max": 17500,
-        "qtd": 103
+        "qtd": 111
       },
       {
         "min": 17500,
         "max": 20000,
-        "qtd": 84
+        "qtd": 86
       },
       {
         "min": 20000,
         "max": 22500,
-        "qtd": 97
+        "qtd": 98
       },
       {
         "min": 22500,
@@ -515,7 +507,7 @@
       {
         "min": 25000,
         "max": 30000,
-        "qtd": 83
+        "qtd": 82
       },
       {
         "min": 30000,

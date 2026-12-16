@@ -1,27 +1,27 @@
 {
-  "referencia": "2026-09",
-  "gerado_em": "2026-11-08T17:43:49+00:00",
+  "referencia": "2026-11",
+  "gerado_em": "2026-12-16T05:22:50+00:00",
   "fonte": {
     "nome": "Portal da Transparência — Servidores SIAPE",
     "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores",
-    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202609_Servidores_SIAPE"
+    "arquivo": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE"
   },
   "filtro_cargo": "^ANALISTA TECN(ICO)? (EM|DE) POLITICAS SOCIAIS$",
-  "total": 1390,
+  "total": 1383,
   "por_situacao": [
     {
       "nome": "ATIVO PERMANENTE",
-      "qtd": 1074
+      "qtd": 1059
     },
     {
       "nome": "ATIVO EM OUTRO ORGAO",
-      "qtd": 316
+      "qtd": 324
     }
   ],
   "por_orgao_exercicio": [
     {
       "nome": "Ministério da Saúde",
-      "qtd": 271
+      "qtd": 269
     },
     {
       "nome": "MIN DESENV ASSIS SOCI FAMIL COMBATE FOME",
@@ -29,23 +29,23 @@
     },
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 114
+      "qtd": 107
     },
     {
       "nome": "Ministério da Educação",
       "qtd": 87
     },
     {
+      "nome": "Presidência da República",
+      "qtd": 76
+    },
+    {
       "nome": "MIN DO DESENV AGR E AGRIC FAMILIAR",
       "qtd": 70
     },
     {
-      "nome": "Presidência da República",
-      "qtd": 70
-    },
-    {
       "nome": "MIN DOS DIR HUM E DA CIDADANIA",
-      "qtd": 66
+      "qtd": 65
     },
     {
       "nome": "MINISTERIO DA CULTURA",
@@ -53,7 +53,7 @@
     },
     {
       "nome": "Ministério da Justiça e Segurança Pública",
-      "qtd": 46
+      "qtd": 47
     },
     {
       "nome": "MINISTERIO DA PREVIDENCIA SOCIAL",
@@ -61,35 +61,35 @@
     },
     {
       "nome": "MINISTERIO DO TRABALHO E EMPREGO",
-      "qtd": 36
+      "qtd": 35
     },
     {
       "nome": "MINISTERIO DAS CIDADES",
-      "qtd": 34
+      "qtd": 35
     },
     {
       "nome": "MINISTERIO DA IGUALDADE RACIAL",
-      "qtd": 33
+      "qtd": 32
     },
     {
       "nome": "Função Escola Nacional de Administração Pública",
-      "qtd": 28
+      "qtd": 27
     },
     {
       "nome": "MINISTERIO DAS MULHERES",
       "qtd": 24
     },
     {
-      "nome": "MINISTERIO DO ESPORTE",
-      "qtd": 23
-    },
-    {
       "nome": "Defensoria Pública da União",
       "qtd": 21
     },
     {
+      "nome": "MINISTERIO DO ESPORTE",
+      "qtd": 21
+    },
+    {
       "nome": "MINISTERIO DOS POVOS INDIGENAS",
-      "qtd": 19
+      "qtd": 18
     },
     {
       "nome": "MINISTERIO DO PLANEJAMENTO E ORCAMENTO",
@@ -108,7 +108,7 @@
       "qtd": 11
     },
     {
-      "nome": "MINISTERIO DA AGRICULTURA E PECUARIA",
+      "nome": "Ministério do Turismo",
       "qtd": 10
     },
     {
@@ -116,20 +116,24 @@
       "qtd": 10
     },
     {
-      "nome": "Ministério do Turismo",
-      "qtd": 9
-    },
-    {
       "nome": "MINISTERIO DA FAZENDA",
       "qtd": 9
     },
     {
-      "nome": "MINISTERIO DO MEIO AMBIENTE",
+      "nome": "Fundação Nacional do Índio",
       "qtd": 8
     },
     {
-      "nome": "Fundação Nacional do Índio",
+      "nome": "MINISTERIO DA AGRICULTURA E PECUARIA",
       "qtd": 8
+    },
+    {
+      "nome": "MINISTERIO DO MEIO AMBIENTE",
+      "qtd": 7
+    },
+    {
+      "nome": "AGENCIA NACIONAL DE PROTECAO DE DADOS",
+      "qtd": 6
     },
     {
       "nome": "Ministério de Minas e Energia",
@@ -152,10 +156,6 @@
       "qtd": 4
     },
     {
-      "nome": "AGENCIA NACIONAL DE PROTECAO DE DADOS",
-      "qtd": 4
-    },
-    {
       "nome": "Instituto Nacional de Colonização e Reforma Agrária",
       "qtd": 4
     },
@@ -168,6 +168,10 @@
       "qtd": 3
     },
     {
+      "nome": "ADVOCACIA-GERAL DA UNIAO",
+      "qtd": 3
+    },
+    {
       "nome": "MIN EMPREEND MICROEMP EMP PEQUENO PORTE",
       "qtd": 3
     },
@@ -177,10 +181,6 @@
     },
     {
       "nome": "INST NAC DE TECN DA INFORMACAO",
-      "qtd": 2
-    },
-    {
-      "nome": "ADVOCACIA-GERAL DA UNIAO",
       "qtd": 2
     },
     {
@@ -212,6 +212,10 @@
       "qtd": 1
     },
     {
+      "nome": "FUNDACAO CASA DE RUI BARBOSA",
+      "qtd": 1
+    },
+    {
       "nome": "Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
       "qtd": 1
     },
@@ -238,16 +242,12 @@
     {
       "nome": "Fundação Cultural Palmares",
       "qtd": 1
-    },
-    {
-      "nome": "Tribunal Regional Eleitoral - DF",
-      "qtd": 1
     }
   ],
   "por_orgao_lotacao": [
     {
       "nome": "MIN GESTAO E INOV EM SERV PUBLICOS",
-      "qtd": 1388
+      "qtd": 1381
     },
     {
       "nome": "Poder Executivo Federal",
@@ -257,7 +257,7 @@
   "por_uf": [
     {
       "nome": "DF",
-      "qtd": 1234
+      "qtd": 1226
     },
     {
       "nome": "Não informado",
@@ -265,11 +265,11 @@
     },
     {
       "nome": "PE",
-      "qtd": 22
+      "qtd": 23
     },
     {
       "nome": "RJ",
-      "qtd": 16
+      "qtd": 17
     },
     {
       "nome": "GO",
@@ -312,10 +312,6 @@
       "qtd": 3
     },
     {
-      "nome": "PA",
-      "qtd": 2
-    },
-    {
       "nome": "AM",
       "qtd": 2
     },
@@ -333,6 +329,10 @@
     },
     {
       "nome": "MA",
+      "qtd": 1
+    },
+    {
+      "nome": "PA",
       "qtd": 1
     },
     {
@@ -364,12 +364,17 @@
     {
       "classe": "A",
       "padrao": "I",
-      "qtd": 679
+      "qtd": 671
+    },
+    {
+      "classe": "A",
+      "padrao": "II",
+      "qtd": 1
     },
     {
       "classe": "A",
       "padrao": "IV",
-      "qtd": 3
+      "qtd": 4
     },
     {
       "classe": "A",
@@ -384,7 +389,7 @@
     {
       "classe": "B",
       "padrao": "II",
-      "qtd": 8
+      "qtd": 6
     },
     {
       "classe": "B",
@@ -394,7 +399,7 @@
     {
       "classe": "B",
       "padrao": "IV",
-      "qtd": 32
+      "qtd": 33
     },
     {
       "classe": "B",
@@ -404,34 +409,34 @@
     {
       "classe": "B",
       "padrao": "VI",
-      "qtd": 64
+      "qtd": 60
     },
     {
       "classe": "C",
       "padrao": "I",
-      "qtd": 39
+      "qtd": 16
     },
     {
       "classe": "C",
       "padrao": "II",
-      "qtd": 106
+      "qtd": 127
     },
     {
       "classe": "C",
       "padrao": "III",
-      "qtd": 433
+      "qtd": 439
     }
   ],
   "funcao": {
-    "com_funcao": 748,
+    "com_funcao": 794,
     "por_sigla": [
       {
         "nome": "FEX",
-        "qtd": 677
+        "qtd": 720
       },
       {
         "nome": "CCX",
-        "qtd": 68
+        "qtd": 71
       },
       {
         "nome": "GF",
@@ -440,51 +445,51 @@
     ]
   },
   "remuneracao_basica_bruta": {
-    "n": 1365,
-    "media": 16219.28,
-    "mediana": 16885.79,
+    "n": 1363,
+    "media": 16378.05,
+    "mediana": 17248.87,
     "p10": 9711.0,
-    "p90": 24002.52,
+    "p90": 24133.64,
     "histograma": [
       {
         "min": 0,
         "max": 10000,
-        "qtd": 369
+        "qtd": 329
       },
       {
         "min": 10000,
         "max": 12500,
-        "qtd": 40
+        "qtd": 43
       },
       {
         "min": 12500,
         "max": 15000,
-        "qtd": 232
+        "qtd": 260
       },
       {
         "min": 15000,
         "max": 17500,
-        "qtd": 76
+        "qtd": 75
       },
       {
         "min": 17500,
         "max": 20000,
-        "qtd": 288
+        "qtd": 284
       },
       {
         "min": 20000,
         "max": 22500,
-        "qtd": 207
+        "qtd": 218
       },
       {
         "min": 22500,
         "max": 25000,
-        "qtd": 21
+        "qtd": 18
       },
       {
         "min": 25000,
         "max": 30000,
-        "qtd": 130
+        "qtd": 134
       },
       {
         "min": 30000,
