@@ -1,0 +1,60 @@
+{
+  "id": "20261216-052329-coerencia",
+  "data": "2026-12-16T05:23:29+00:00",
+  "metodo": {
+    "id": "coerencia",
+    "descricao": "Coerência interna: todos os arquivos de data/ conferidos entre si (somas, índice, latest, filtro de cargo), sem consulta ao portal."
+  },
+  "resultado": "ok",
+  "commit": "a4ea9c161dd49accae82b607d4bc0a0e3bf96b33",
+  "execucao": {
+    "origem": "github-actions",
+    "evento": "workflow_run",
+    "url": "https://github.com/ariribeiro/dashboard-carreiras/actions/runs/49726007558"
+  },
+  "auditado": {
+    "carreiras": {
+      "ati": {
+        "arquivos": 166,
+        "de": "201301",
+        "ate": "202611"
+      },
+      "atps": {
+        "arquivos": 160,
+        "de": "201307",
+        "ate": "202611"
+      },
+      "eppgg": {
+        "arquivos": 166,
+        "de": "201301",
+        "ate": "202611"
+      },
+      "ace": {
+        "arquivos": 166,
+        "de": "201301",
+        "ate": "202611"
+      },
+      "aie": {
+        "arquivos": 166,
+        "de": "201301",
+        "ate": "202611"
+      },
+      "affc": {
+        "arquivos": 82,
+        "de": "202001",
+        "ate": "202611"
+      }
+    }
+  },
+  "verificacoes": 11790,
+  "divergencias": [],
+  "avisos": [
+    "ati: meses sem arquivo entre 201301 e 202611: 202610.",
+    "atps: meses sem arquivo entre 201307 e 202611: 202610.",
+    "eppgg: meses sem arquivo entre 201301 e 202611: 202610.",
+    "ace: meses sem arquivo entre 201301 e 202611: 202610.",
+    "aie: meses sem arquivo entre 201301 e 202611: 202610.",
+    "affc: meses sem arquivo entre 202001 e 202611: 202610.",
+    "Órgãos de exercício sem linha em orgaos_coordenadas.csv (arquivos mensais em que aparecem): Instituto Nacional de Metrologia, Qualidade e Tecnologia (120); Autoridade Pública Olímpica (108); Comando da Aeronáutica (100); Ministério da Pesca e Aquicultura (84); Instituto Federal de São Paulo (42); Autoridade de Governança do Legado Olímpico (41); TELEBRAS - TELECOM. BRASILEIRAS S.A. (33); Telebras- Holding (29); Ministério Público do Trabalho (28); Tribunal Regional Eleitoral - GO (26); Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (16); Governo do Estado do Ceará (14); Assembléia Legislativa - Rio de Janeiro (13); Governo do Estado de Rondônia (10); Instituto de Resseguros do Brasil (8); Companhia das Docas do Estado da Bahia (4); Universidade Federal Rural de Pernambuco (1)."
+  ]
+}

@@ -113,12 +113,60 @@
         "202609"
       ],
       "arquivo": "registros/20261115-181023-recontagem.json"
+    },
+    {
+      "id": "20261216-052329-coerencia",
+      "data": "2026-12-16T05:23:29+00:00",
+      "metodo": "coerencia",
+      "resultado": "ok",
+      "verificacoes": 11790,
+      "divergencias": 0,
+      "meses": "todos",
+      "arquivo": "registros/20261216-052329-coerencia.json"
+    },
+    {
+      "id": "20261216-052329-recontagem",
+      "data": "2026-12-16T05:23:29+00:00",
+      "metodo": "recontagem",
+      "resultado": "ok",
+      "verificacoes": 224,
+      "divergencias": 0,
+      "meses": [
+        "201508",
+        "201603",
+        "202611"
+      ],
+      "arquivo": "registros/20261216-052329-recontagem.json"
     }
   ],
   "cobertura_recontagem": {
     "201406": {
       "data": "2026-11-11T18:47:32+00:00",
       "registro": "20261111-184732-recontagem",
+      "carreiras": [
+        "ace",
+        "aie",
+        "ati",
+        "atps",
+        "eppgg"
+      ],
+      "resultado": "ok"
+    },
+    "201508": {
+      "data": "2026-12-16T05:23:29+00:00",
+      "registro": "20261216-052329-recontagem",
+      "carreiras": [
+        "ace",
+        "aie",
+        "ati",
+        "atps",
+        "eppgg"
+      ],
+      "resultado": "ok"
+    },
+    "201603": {
+      "data": "2026-12-16T05:23:29+00:00",
+      "registro": "20261216-052329-recontagem",
       "carreiras": [
         "ace",
         "aie",
@@ -296,6 +344,19 @@
     "202609": {
       "data": "2026-11-15T18:10:23+00:00",
       "registro": "20261115-181023-recontagem",
+      "carreiras": [
+        "ace",
+        "affc",
+        "aie",
+        "ati",
+        "atps",
+        "eppgg"
+      ],
+      "resultado": "ok"
+    },
+    "202611": {
+      "data": "2026-12-16T05:23:29+00:00",
+      "registro": "20261216-052329-recontagem",
       "carreiras": [
         "ace",
         "affc",

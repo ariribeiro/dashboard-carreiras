@@ -1,0 +1,748 @@
+{
+  "id": "20261216-052329-recontagem",
+  "data": "2026-12-16T05:23:29+00:00",
+  "metodo": {
+    "id": "recontagem",
+    "descricao": "Recontagem independente: ZIP Servidores_SIAPE baixado do Portal da Transparência e agregados recalculados por scripts/auditar.py (biblioteca padrão, sem código de gerar_dados.py), comparados com data/<carreira>/AAAAMM.json."
+  },
+  "resultado": "ok",
+  "commit": "a4ea9c161dd49accae82b607d4bc0a0e3bf96b33",
+  "execucao": {
+    "origem": "github-actions",
+    "evento": "workflow_run",
+    "url": "https://github.com/ariribeiro/dashboard-carreiras/actions/runs/49726007558"
+  },
+  "auditado": {
+    "carreiras": [
+      "ace",
+      "affc",
+      "aie",
+      "ati",
+      "atps",
+      "eppgg"
+    ],
+    "meses": {
+      "202611": {
+        "carreiras": [
+          "ace",
+          "affc",
+          "aie",
+          "ati",
+          "atps",
+          "eppgg"
+        ],
+        "divergencias": 0
+      },
+      "201508": {
+        "carreiras": [
+          "ace",
+          "aie",
+          "ati",
+          "atps",
+          "eppgg"
+        ],
+        "divergencias": 0
+      },
+      "201603": {
+        "carreiras": [
+          "ace",
+          "aie",
+          "ati",
+          "atps",
+          "eppgg"
+        ],
+        "divergencias": 0
+      }
+    },
+    "sorteio": {
+      "semente": 101300333,
+      "quantidade": 2,
+      "candidatos": 149,
+      "criterio": "meses publicados ainda sem recontagem; se todos já tiverem, qualquer mês publicado"
+    },
+    "fontes": [
+      {
+        "mes": "202611",
+        "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores/202611_Servidores_SIAPE",
+        "sha256": "d76a387872a348ffbf4acbaf25b477f8988a95b98b3499f7fcb3308100f007a4",
+        "bytes": 87598957,
+        "origem": "download"
+      },
+      {
+        "mes": "201508",
+        "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores/201508_Servidores_SIAPE",
+        "sha256": "69139c484af31ac12e23d89e9fd06fc46ff1f701e9c265dba422c702fdbabd3f",
+        "bytes": 86250696,
+        "origem": "download"
+      },
+      {
+        "mes": "201603",
+        "url": "https://portaldatransparencia.gov.br/download-de-dados/servidores/201603_Servidores_SIAPE",
+        "sha256": "cf271c0ade18c87775f3f89f2334f3722f3b6f4dc18e5598706569fc77c7609a",
+        "bytes": 87368716,
+        "origem": "download"
+      }
+    ]
+  },
+  "verificacoes": 224,
+  "divergencias": [],
+  "avisos": [
+    "affc/201508: sem arquivo publicado em data/; não comparado.",
+    "affc/201603: sem arquivo publicado em data/; não comparado."
+  ],
+  "diagnosticos": {
+    "202611": {
+      "ati": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA EM TECNOL DA INFORMACAO",
+            "linhas": 758
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA TECNICO EXECUTIVO",
+            "linhas": 6081
+          },
+          {
+            "cargo": "ANALISTA DE TEC DA INFORMACAO",
+            "linhas": 3049
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1781
+          },
+          {
+            "cargo": "ANALISTA TECN EM POLITICAS SOCIAIS",
+            "linhas": 1383
+          },
+          {
+            "cargo": "ANALISTA PLAN GEST INF INFOR GEOG ESTATI",
+            "linhas": 878
+          },
+          {
+            "cargo": "ANALISTA DE TECNOL DA INFORMACAO - 40H",
+            "linhas": 404
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 332
+          },
+          {
+            "cargo": "ANALISTA TECN DE JUSTICA E DEFESA",
+            "linhas": 231
+          },
+          {
+            "cargo": "ANALISTA TECN DE DESENV SOCIOECON",
+            "linhas": 195
+          },
+          {
+            "cargo": "ANALISTA DESENV TECN NUCLEAR E DEFESA",
+            "linhas": 180
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 102
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 82
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 35
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 12
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE DOC E INFORMACAO",
+            "linhas": 6
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 13,
+        "mediana_com_funcao": 21154.29,
+        "mediana_sem_funcao": 11150.8
+      },
+      "atps": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA TECN EM POLITICAS SOCIAIS",
+            "linhas": 1383
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA TECNICO EXECUTIVO",
+            "linhas": 6081
+          },
+          {
+            "cargo": "ANALISTA DO SEGURO SOCIAL",
+            "linhas": 4285
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1781
+          },
+          {
+            "cargo": "ANALISTA EM TECNOL DA INFORMACAO",
+            "linhas": 758
+          },
+          {
+            "cargo": "ANALISTA DE TECNOL DA INFORMACAO - 40H",
+            "linhas": 404
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 332
+          },
+          {
+            "cargo": "ANALISTA TECN DE JUSTICA E DEFESA",
+            "linhas": 231
+          },
+          {
+            "cargo": "ANALISTA TECN DE DESENV SOCIOECON",
+            "linhas": 195
+          },
+          {
+            "cargo": "ANALISTA DESENV TECN NUCLEAR E DEFESA",
+            "linhas": 180
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 102
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 82
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 35
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE COMUNIC SOCIAL",
+            "linhas": 16
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 12
+          },
+          {
+            "cargo": "ANALISTA - ASSISTENTE SOCIAL",
+            "linhas": 4
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 20,
+        "mediana_com_funcao": 19718.86,
+        "mediana_sem_funcao": 9711.0
+      },
+      "eppgg": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ESP POL PUBL GESTAO GOVERNAMENTAL",
+            "linhas": 1060
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ESPEC GESTAO DE PROJETOS - 40H",
+            "linhas": 55
+          },
+          {
+            "cargo": "ESPECIALISTA CET PROD INOV SAUDE PUBLICA",
+            "linhas": 47
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 73,
+        "mediana_com_funcao": 41887.87,
+        "mediana_sem_funcao": 36694.0
+      },
+      "ace": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE COMERCIO EXTERIOR",
+            "linhas": 434
+          }
+        ],
+        "cargos_parecidos_rejeitados": [],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 25,
+        "mediana_com_funcao": 41149.87,
+        "mediana_sem_funcao": 35684.22
+      },
+      "aie": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE INFRA-ESTRUTURA",
+            "linhas": 1031
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA EM INFRA-ESTRUT DE TRANSPORTES",
+            "linhas": 751
+          },
+          {
+            "cargo": "ANALISTA PLANEJ G INFRAEST PROP IND",
+            "linhas": 181
+          },
+          {
+            "cargo": "ANALISTA DE INFRAESTRUT DE TI - NS",
+            "linhas": 6
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 23,
+        "mediana_com_funcao": 29145.97,
+        "mediana_sem_funcao": 17729.98
+      },
+      "affc": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "AUDITOR FEDERAL DE FINANCAS E CONTROLE",
+            "linhas": 2561
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "AUDITOR-FISCAL DA RECEITA FEDERAL BRASIL",
+            "linhas": 6541
+          },
+          {
+            "cargo": "AUDITOR FISCAL FEDERAL AGROPEC",
+            "linhas": 2473
+          },
+          {
+            "cargo": "AUD FEDERAL FIN E CONTROLE - (EX-TER)",
+            "linhas": 22
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 57,
+        "mediana_com_funcao": 39602.64,
+        "mediana_sem_funcao": 36694.0
+      }
+    },
+    "201508": {
+      "ati": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA EM TECNOLOGIA DA INFORMACAO",
+            "linhas": 341
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA DE TEC DA INFORMACAO",
+            "linhas": 2502
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1764
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 1315
+          },
+          {
+            "cargo": "ANALISTA TECNICO DE POLITICAS SOCIAIS",
+            "linhas": 802
+          },
+          {
+            "cargo": "ANALISTA PLAN GEST INF INFOR GEOG ESTATI",
+            "linhas": 726
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 309
+          },
+          {
+            "cargo": "ANALISTA TECNICO-ADMINISTRATIVO",
+            "linhas": 273
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 78
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 40
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA DA INFORMACAO",
+            "linhas": 30
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA DE INFORMACOES",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO II",
+            "linhas": 13
+          },
+          {
+            "cargo": "ANALISTA TECNICO",
+            "linhas": 7
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE DOC E INFORMACAO",
+            "linhas": 5
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 6,
+        "mediana_com_funcao": 10994.19,
+        "mediana_sem_funcao": 9065.24
+      },
+      "atps": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA TECNICO DE POLITICAS SOCIAIS",
+            "linhas": 802
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA DO SEGURO SOCIAL",
+            "linhas": 4322
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1764
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 1315
+          },
+          {
+            "cargo": "ANALISTA EM TECNOLOGIA DA INFORMACAO",
+            "linhas": 341
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 309
+          },
+          {
+            "cargo": "ANALISTA TECNICO-ADMINISTRATIVO",
+            "linhas": 273
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 78
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 40
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA DA INFORMACAO",
+            "linhas": 30
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE COMUNIC SOCIAL",
+            "linhas": 16
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO II",
+            "linhas": 13
+          },
+          {
+            "cargo": "ANALISTA TECNICO",
+            "linhas": 7
+          },
+          {
+            "cargo": "ANALISTA - ASSISTENTE SOCIAL",
+            "linhas": 4
+          },
+          {
+            "cargo": "ANALISTA PESQ E TECNOLOGIA III",
+            "linhas": 3
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 8,
+        "mediana_com_funcao": 8032.8,
+        "mediana_sem_funcao": 6330.28
+      },
+      "eppgg": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ESP POL PUBL GESTAO GOVERNAMENTAL",
+            "linhas": 1015
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ESPECIALISTA CET PROD INOV SAUDE PUBLICA",
+            "linhas": 43
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 39,
+        "mediana_com_funcao": 24204.37,
+        "mediana_sem_funcao": 20429.09
+      },
+      "ace": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE COMERCIO EXTERIOR",
+            "linhas": 428
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA COMERC INTERNACIONAL",
+            "linhas": 2
+          },
+          {
+            "cargo": "ANALISTA COMERCIAL",
+            "linhas": 1
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 6,
+        "mediana_com_funcao": 23093.62,
+        "mediana_sem_funcao": 16475.3
+      },
+      "aie": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE INFRA-ESTRUTURA",
+            "linhas": 738
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA EM INFRA-ESTRUT DE TRANSPORTES",
+            "linhas": 737
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 10,
+        "mediana_com_funcao": 14040.44,
+        "mediana_sem_funcao": 11227.17
+      }
+    },
+    "201603": {
+      "ati": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA EM TECNOLOGIA DA INFORMACAO",
+            "linhas": 509
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA DE TEC DA INFORMACAO",
+            "linhas": 2559
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1775
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 1326
+          },
+          {
+            "cargo": "ANALISTA TECNICO DE POLITICAS SOCIAIS",
+            "linhas": 779
+          },
+          {
+            "cargo": "ANALISTA PLAN GEST INF INFOR GEOG ESTATI",
+            "linhas": 716
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 303
+          },
+          {
+            "cargo": "ANALISTA TECNICO-ADMINISTRATIVO",
+            "linhas": 258
+          },
+          {
+            "cargo": "ANALISTA DE TECNOL DA INFORMACAO - 40H",
+            "linhas": 158
+          },
+          {
+            "cargo": "ANALISTA DESENV TECN NUCLEAR E DEFESA",
+            "linhas": 121
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 78
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 40
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA DE INFORMACOES",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO II",
+            "linhas": 13
+          },
+          {
+            "cargo": "ANALISTA TECNICO",
+            "linhas": 6
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 6,
+        "mediana_com_funcao": 11060.87,
+        "mediana_sem_funcao": 8218.22
+      },
+      "atps": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA TECNICO DE POLITICAS SOCIAIS",
+            "linhas": 779
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA DO SEGURO SOCIAL",
+            "linhas": 4434
+          },
+          {
+            "cargo": "ANALISTA EM CIENCIA E TECNOLOGIA",
+            "linhas": 1775
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO",
+            "linhas": 1326
+          },
+          {
+            "cargo": "ANALISTA EM TECNOLOGIA DA INFORMACAO",
+            "linhas": 509
+          },
+          {
+            "cargo": "ANALISTA TECNICO DA SUSEP",
+            "linhas": 303
+          },
+          {
+            "cargo": "ANALISTA TECNICO-ADMINISTRATIVO",
+            "linhas": 258
+          },
+          {
+            "cargo": "ANALISTA DE TECNOL DA INFORMACAO - 40H",
+            "linhas": 158
+          },
+          {
+            "cargo": "ANALISTA DESENV TECN NUCLEAR E DEFESA",
+            "linhas": 121
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE TECNOL DA INFORM",
+            "linhas": 78
+          },
+          {
+            "cargo": "ANALISTA DE TECNOLOGIA MILITAR",
+            "linhas": 40
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO III",
+            "linhas": 17
+          },
+          {
+            "cargo": "ANALISTA - ANALISTA DE COMUNIC SOCIAL",
+            "linhas": 16
+          },
+          {
+            "cargo": "ANALISTA TECNICO ADMINISTRATIVO II",
+            "linhas": 13
+          },
+          {
+            "cargo": "ANALISTA TECNICO",
+            "linhas": 6
+          },
+          {
+            "cargo": "ANALISTA - ASSISTENTE SOCIAL",
+            "linhas": 4
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 7,
+        "mediana_com_funcao": 8419.64,
+        "mediana_sem_funcao": 6717.12
+      },
+      "eppgg": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ESP POL PUBL GESTAO GOVERNAMENTAL",
+            "linhas": 1009
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ESPECIALISTA CET PROD INOV SAUDE PUBLICA",
+            "linhas": 43
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 39,
+        "mediana_com_funcao": 24204.37,
+        "mediana_sem_funcao": 20796.81
+      },
+      "ace": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE COMERCIO EXTERIOR",
+            "linhas": 423
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA COMERC INTERNACIONAL",
+            "linhas": 2
+          },
+          {
+            "cargo": "ANALISTA COMERCIAL",
+            "linhas": 1
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 6,
+        "mediana_com_funcao": 22727.81,
+        "mediana_sem_funcao": 16804.81
+      },
+      "aie": {
+        "cargos_aceitos_pelo_filtro": [
+          {
+            "cargo": "ANALISTA DE INFRA-ESTRUTURA",
+            "linhas": 728
+          }
+        ],
+        "cargos_parecidos_rejeitados": [
+          {
+            "cargo": "ANALISTA EM INFRA-ESTRUT DE TRANSPORTES",
+            "linhas": 735
+          }
+        ],
+        "servidores_com_mais_de_uma_linha_de_remuneracao": 0,
+        "servidores_sem_linha_de_remuneracao": 12,
+        "mediana_com_funcao": 14040.44,
+        "mediana_sem_funcao": 11227.17
+      }
+    }
+  }
+}
