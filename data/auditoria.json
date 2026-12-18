@@ -2,38 +2,43 @@
   "repositorio": "https://github.com/ariribeiro/dashboard-carreiras",
   "coerencia": {
     "ace": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     },
     "affc": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     },
     "aie": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     },
     "ati": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     },
     "atps": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     },
     "eppgg": {
-      "data": "2026-12-16T05:23:29+00:00",
-      "registro": "20261216-052329-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "registro": "20261218-224017-coerencia",
       "resultado": "ok"
     }
   },
   "recontagem": {
     "ace": {
+      "201304": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201406": {
         "data": "2026-11-11T18:47:32+00:00",
         "registro": "20261111-184732-recontagem",
@@ -47,6 +52,11 @@
       "201603": {
         "data": "2026-12-16T05:23:29+00:00",
         "registro": "20261216-052329-recontagem",
+        "resultado": "ok"
+      },
+      "201701": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       },
       "201707": {
@@ -120,8 +130,8 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     },
@@ -137,12 +147,17 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     },
     "aie": {
+      "201304": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201406": {
         "data": "2026-11-11T18:47:32+00:00",
         "registro": "20261111-184732-recontagem",
@@ -156,6 +171,11 @@
       "201603": {
         "data": "2026-12-16T05:23:29+00:00",
         "registro": "20261216-052329-recontagem",
+        "resultado": "ok"
+      },
+      "201701": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       },
       "201707": {
@@ -229,12 +249,17 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     },
     "ati": {
+      "201304": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201406": {
         "data": "2026-11-11T18:47:32+00:00",
         "registro": "20261111-184732-recontagem",
@@ -248,6 +273,11 @@
       "201603": {
         "data": "2026-12-16T05:23:29+00:00",
         "registro": "20261216-052329-recontagem",
+        "resultado": "ok"
+      },
+      "201701": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       },
       "201707": {
@@ -326,8 +356,8 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     },
@@ -347,6 +377,11 @@
         "registro": "20261216-052329-recontagem",
         "resultado": "ok"
       },
+      "201701": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201707": {
         "data": "2026-11-15T18:10:23+00:00",
         "registro": "20261115-181023-recontagem",
@@ -418,12 +453,17 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     },
     "eppgg": {
+      "201304": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201406": {
         "data": "2026-11-11T18:47:32+00:00",
         "registro": "20261111-184732-recontagem",
@@ -439,6 +479,11 @@
         "registro": "20261216-052329-recontagem",
         "resultado": "ok"
       },
+      "201701": {
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
+        "resultado": "ok"
+      },
       "201707": {
         "data": "2026-11-15T18:10:23+00:00",
         "registro": "20261115-181023-recontagem",
@@ -510,8 +555,8 @@
         "resultado": "ok"
       },
       "202611": {
-        "data": "2026-12-16T05:23:29+00:00",
-        "registro": "20261216-052329-recontagem",
+        "data": "2026-12-18T22:40:17+00:00",
+        "registro": "20261218-224017-recontagem",
         "resultado": "ok"
       }
     }
@@ -725,6 +770,46 @@
       "verificacoes": 224,
       "divergencias": 0,
       "execucao": "https://github.com/ariribeiro/dashboard-carreiras/actions/runs/49726007558"
+    },
+    {
+      "id": "20261218-224017-coerencia",
+      "data": "2026-12-18T22:40:17+00:00",
+      "metodo": "coerencia",
+      "resultado": "ok",
+      "carreiras": [
+        "ace",
+        "affc",
+        "aie",
+        "ati",
+        "atps",
+        "eppgg"
+      ],
+      "meses": null,
+      "verificacoes": 11868,
+      "divergencias": 0,
+      "execucao": "https://github.com/ariribeiro/dashboard-carreiras/actions/runs/50403508298"
+    },
+    {
+      "id": "20261218-224017-recontagem",
+      "data": "2026-12-18T22:40:17+00:00",
+      "metodo": "recontagem",
+      "resultado": "ok",
+      "carreiras": [
+        "ace",
+        "affc",
+        "aie",
+        "ati",
+        "atps",
+        "eppgg"
+      ],
+      "meses": [
+        "201304",
+        "201701",
+        "202611"
+      ],
+      "verificacoes": 210,
+      "divergencias": 0,
+      "execucao": "https://github.com/ariribeiro/dashboard-carreiras/actions/runs/50403508298"
     }
   ]
 }
